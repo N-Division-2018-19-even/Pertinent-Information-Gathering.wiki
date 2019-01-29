@@ -25,4 +25,9 @@ SLNO|Electronics|Mechanical
 * A servo consisits of a motor(DC or AC),a potentiometer,gear assembly and a controlling circuit.
 * A servo motor is an electrical device which can push or rotate an object with precision.
 ## Refrences
+* https://howtomechatronics.com/projects/arduino-color-sorter-project/
+* https://www.eeweb.com/featured-projects/arduino-color-sorter-project
+* https://www.instructables.com/id/How-to-Make-Color-Shorting-Machine-Arduino-Based/
 * 
+https://youtu.be/pEQDG7iNwKY
+* https://youtu.be/_55RwLG7kF0
