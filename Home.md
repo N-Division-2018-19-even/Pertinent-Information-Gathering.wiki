@@ -1,9 +1,11 @@
 Pertinent-Information-Gathering
 ## Existing solutions to the problem
  1. Physical Sorting
+ 2.
 ## DIY projects
  1. Muncipal solid waste processing sorting plant.
  2. Automatic coin sorting machine.
+ 3. 
 ## Components and Sub-Components
 
 SLNO|Electronics|Mechanical
