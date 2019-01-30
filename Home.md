@@ -1,4 +1,4 @@
-# Pertinent-Information-Gathering
+Pertinent-Information-Gathering
 ## Existing solutions to the problem
  1. Physical Sorting
 ## DIY projects
@@ -31,3 +31,4 @@ SLNO|Electronics|Mechanical
 * 
 https://youtu.be/pEQDG7iNwKY
 * https://youtu.be/_55RwLG7kF0
+![](# ![](https://blog.arduino.cc/wp-content/uploads/2016/07/Candy.png)
