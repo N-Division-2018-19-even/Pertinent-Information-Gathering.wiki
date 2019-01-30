@@ -52,10 +52,20 @@ SLNO|Electronics|Mechanical
 * https://www.instructables.com/id/How-to-Make-Color-Shorting-Machine-Arduino-Based/
 * https://youtu.be/pEQDG7iNwKY
 * https://youtu.be/_55RwLG7kF0
- 
+* https://youtu.be/hgYiugESh6Y
+* https://youtu.be/yGY-M5qWnqQ
+* https://youtu.be/DJilHknCstA
+* https://youtu.be/IRf_K09uJE8
+* https://www.instructables.com/howto/Sorting+machine/
+* https://en.m.wikipedia.org/wiki/Colour_sorter
+* https://www.instructables.com/id/Magical-Marble-Sorting-Machine/
+*  https://youtu.be/hPCc3_tRJQc
+*  https://youtu.be/-SVn6lxjBEo
+* https://www.instructables.com/howto/Sorting+machine/
 ![](https://blog.arduino.cc/wp-content/uploads/2016/07/Candy.png)
 
 ![](https://user-images.githubusercontent.com/46948960/51994657-483c7100-24d7-11e9-8999-8ca83c2668d6.jpg)
 
+![images](https://user-images.githubusercontent.com/46948960/51995167-314a4e80-24d8-11e9-93ef-19f2a24255c7.jpg)
 
 
