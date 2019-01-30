@@ -45,3 +45,4 @@ SLNO|Electronics|Mechanical
 ![](https://blog.arduino.cc/wp-content/uploads/2016/07/Candy.png)
 ![](https://user-images.githubusercontent.com/46948960/51963221-e05f3980-2488-11e9-8615-abd4b31ef207.jpg)
 ![](![download 1](https://user-images.githubusercontent.com/46948960/51990656-86ce2d80-24cf-11e9-9ff8-d9cb7341029a.jpg))
+![](![download 2](https://user-images.githubusercontent.com/46948960/51990680-8f266880-24cf-11e9-9a28-7fca0cd5f331.jpg))
