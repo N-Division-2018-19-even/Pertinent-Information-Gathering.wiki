@@ -39,7 +39,7 @@ SLNO|Electronics|Mechanical
 * An actuator is a motor that converts energy into torque which than moves or controls a mechanism or a sysytem into which it has been incorporated.
 * An actuator typically runs on electirc or pressure.
 
-
+![download](https://user-images.githubusercontent.com/46948960/51993918-c0099c00-24d5-11e9-8f07-7351aa4f0b86.jpg)
 
 ****5.battery****
 * A battery works on the oxidation and reduction reaction of an electrolyte with metals. ... As a result of the oxidation reaction, one electrode gets negatively charged called cathode and due to the reduction reaction, another electrode gets positively charged called anode.
