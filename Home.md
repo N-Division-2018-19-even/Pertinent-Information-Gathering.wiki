@@ -29,6 +29,7 @@ SLNO|Electronics|Mechanical
 * https://www.eeweb.com/featured-projects/arduino-color-sorter-project
 * https://www.instructables.com/id/How-to-Make-Color-Shorting-Machine-Arduino-Based/
 * 
-https://youtu.be/pEQDG7iNwKY
+* https://youtu.be/pEQDG7iNwKY
 * https://youtu.be/_55RwLG7kF0
 ![](# ![](https://blog.arduino.cc/wp-content/uploads/2016/07/Candy.png)
+![](https://user-images.githubusercontent.com/46948960/51963221-e05f3980-2488-11e9-8615-abd4b31ef207.jpg)
