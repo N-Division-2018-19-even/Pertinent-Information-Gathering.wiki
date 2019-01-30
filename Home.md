@@ -11,6 +11,8 @@ SLNO|Electronics|Mechanical
 1|Arduino|cardboard
 2|Color Sensor
 3|Servo Motor
+4|Actuator
+5|Battery
 
 ## Mechanisms/Working principle of the components
  ****1.Arduino****
@@ -19,17 +21,24 @@ SLNO|Electronics|Mechanical
    the physical and digital world.
  
 ****2.Sensor****
-* 
+* The colours within the scanned colour range are then detected. Scan function Colour sensors operate according to the energetic reflection principle, whereby the partial spectra of red, green and blue are evaluated separately. ... The switching output is activated if the colour values are within the defined tolerance range.
 
 **3.Servo Motors**
 * A servo consisits of a motor(DC or AC),a potentiometer,gear assembly and a controlling circuit.
 * A servo motor is an electrical device which can push or rotate an object with precision.
+
+****4.Actuators****
+* An actuator is a motor that converts energy into torque which than moves or controls a mechanism or a sysytem into which it has been incorporated.
+* An actuator typically runs on electirc or pressure.
+
+****5.battery****
+* A battery works on the oxidation and reduction reaction of an electrolyte with metals. ... As a result of the oxidation reaction, one electrode gets negatively charged called cathode and due to the reduction reaction, another electrode gets positively charged called anode.
 ## Refrences
 * https://howtomechatronics.com/projects/arduino-color-sorter-project/
 * https://www.eeweb.com/featured-projects/arduino-color-sorter-project
 * https://www.instructables.com/id/How-to-Make-Color-Shorting-Machine-Arduino-Based/
-* 
 * https://youtu.be/pEQDG7iNwKY
 * https://youtu.be/_55RwLG7kF0
-![](# ![](https://blog.arduino.cc/wp-content/uploads/2016/07/Candy.png)
+ 
+![](https://blog.arduino.cc/wp-content/uploads/2016/07/Candy.png)
 ![](https://user-images.githubusercontent.com/46948960/51963221-e05f3980-2488-11e9-8615-abd4b31ef207.jpg)
