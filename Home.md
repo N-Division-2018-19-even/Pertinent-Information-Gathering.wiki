@@ -1,11 +1,14 @@
 # Pertinent-Information-Gathering
 ## Existing solutions to the problem
  1. Physical Sorting
- 2.
+ 2. Grain sorting
+ 3. Magical marble sorting
+ 4. Plastic sorting
+ 5. Coin sorting
 ## DIY projects
- 1. Muncipal solid waste processing sorting plant.
+ 1. Waste sorting machine.
  2. Automatic coin sorting machine.
- 3. 
+ 3. Magical marble sorting 
 ## Components and Sub-Components
 
 SLNO|Electronics|Mechanical
