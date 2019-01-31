@@ -29,12 +29,12 @@ SLNO|Electronics|Mechanical
  * Arduino is an open source hardware and software company,project and user community that designs and manufactures single 
    board  microcontrollers for building digital devices and interactive objects that can sense and control objects in 
    the physical and digital world.
-1![](https://user-images.githubusercontent.com/46948960/51963221-e05f3980-2488-11e9-8615-abd4b31ef207.jpg)
+[1]![](https://user-images.githubusercontent.com/46948960/51963221-e05f3980-2488-11e9-8615-abd4b31ef207.jpg)
  
 ****2.Sensor****
 * The colours within the scanned colour range are then detected. Scan function Colour sensors operate according to the energetic reflection principle, whereby the partial spectra of red, green and blue are evaluated separately. ... The switching output is activated if the colour values are within the defined tolerance range.
 
-2![download 2](https://user-images.githubusercontent.com/46948960/51990680-8f266880-24cf-11e9-9a28-7fca0cd5f331.jpg)
+[2]![download 2](https://user-images.githubusercontent.com/46948960/51990680-8f266880-24cf-11e9-9a28-7fca0cd5f331.jpg)
 
 **3.Servo Motors**
 * A servo consisits of a motor(DC or AC),a potentiometer,gear assembly and a controlling circuit.
@@ -57,31 +57,4 @@ SLNO|Electronics|Mechanical
 ****6.Breadboard****
 
 ## Refrences
-* 1.https://learn.sparkfun.com/tutorials/what-is-an-arduino/all
-* 2.https://www.amazon.com/SunFounder-TCS3200-Recognition-Arduino-Raspberry/dp/B013QUDG3S
-* 3.https://www.amazon.in/Robodo-Electronics-Tower-Micro-Servo/dp/B00MTFFAE0
-* 4.https://www.robotshop.com/community/tutorials/show/basics-how-do-i-choose-an-actuator
-* 5.https://www.toolstation.com/duracell-plus-power-battery/p43934
-* 6.https://www.amazon.com/BB400-Solderless-Plug-BreadBoard-tie-points/dp/B0040Z1ERO
-* https://howtomechatronics.com/projects/arduino-color-sorter-project/
-* https://www.eeweb.com/featured-projects/arduino-color-sorter-project
-* https://www.instructables.com/id/How-to-Make-Color-Shorting-Machine-Arduino-Based/
-* https://youtu.be/pEQDG7iNwKY
-* https://youtu.be/_55RwLG7kF0
-* https://youtu.be/hgYiugESh6Y
-* https://youtu.be/yGY-M5qWnqQ
-* https://youtu.be/DJilHknCstA
-* https://youtu.be/IRf_K09uJE8
-* https://www.instructables.com/howto/Sorting+machine/
-* https://en.m.wikipedia.org/wiki/Colour_sorter
-* https://www.instructables.com/id/Magical-Marble-Sorting-Machine/
-*  https://youtu.be/hPCc3_tRJQc
-*  https://youtu.be/-SVn6lxjBEo
-* https://www.instructables.com/howto/Sorting+machine/
-![](https://blog.arduino.cc/wp-content/uploads/2016/07/Candy.png)
-
-![](https://user-images.githubusercontent.com/46948960/51994657-483c7100-24d7-11e9-8999-8ca83c2668d6.jpg)
-
-![images](https://user-images.githubusercontent.com/46948960/51995167-314a4e80-24d8-11e9-93ef-19f2a24255c7.jpg)
-
-
+*c
